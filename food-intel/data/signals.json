@@ -1,26 +1,10 @@
 {
   "schema_version": "0.5",
-  "generated_at": "2026-12-06T18:05:36Z",
-  "articles_24h": 56,
-  "articles_previous_6d": 1058,
-  "images_24h": 9,
+  "generated_at": "2026-12-07T00:31:13Z",
+  "articles_24h": 69,
+  "articles_previous_6d": 1052,
+  "images_24h": 10,
   "trending_topics": [
-    {
-      "id": "packaging_design",
-      "label_fa": "بسته‌بندی و طراحی بسته‌بندی",
-      "count_24h": 2,
-      "previous_daily_avg": 0.33,
-      "acceleration": 4.0,
-      "series_7d": [
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        2
-      ]
-    },
     {
       "id": "packaging",
       "label_fa": "بسته‌بندی",
@@ -33,136 +17,152 @@
         0,
         0,
         0,
-        0,
-        2
-      ]
-    },
-    {
-      "id": "robotics",
-      "label_fa": "رباتیک",
-      "count_24h": 2,
-      "previous_daily_avg": 0.83,
-      "acceleration": 2.4,
-      "series_7d": [
-        1,
-        1,
-        0,
-        0,
-        0,
-        1,
-        1
-      ]
-    },
-    {
-      "id": "automation",
-      "label_fa": "اتوماسیون",
-      "count_24h": 2,
-      "previous_daily_avg": 0.83,
-      "acceleration": 2.4,
-      "series_7d": [
         2,
-        0,
-        0,
-        0,
+        0
+      ]
+    },
+    {
+      "id": "packaging_design",
+      "label_fa": "بسته‌بندی و طراحی بسته‌بندی",
+      "count_24h": 2,
+      "previous_daily_avg": 0.33,
+      "acceleration": 4.0,
+      "series_7d": [
         0,
         1,
-        1
+        0,
+        1,
+        0,
+        2,
+        0
       ]
     },
     {
       "id": "regulation",
       "label_fa": "قانون‌گذاری و مقررات",
       "count_24h": 12,
-      "previous_daily_avg": 17.5,
-      "acceleration": 0.69,
+      "previous_daily_avg": 17.67,
+      "acceleration": 0.68,
       "series_7d": [
-        15,
         12,
         17,
         18,
         25,
         19,
-        11
+        12,
+        0
+      ]
+    },
+    {
+      "id": "delivery_drive_thru",
+      "label_fa": "دلیوری و درایو‌ثرو",
+      "count_24h": 17,
+      "previous_daily_avg": 26.67,
+      "acceleration": 0.64,
+      "series_7d": [
+        13,
+        31,
+        34,
+        36,
+        19,
+        17,
+        0
       ]
     },
     {
       "id": "supply_chain",
       "label_fa": "زنجیره تأمین",
       "count_24h": 4,
-      "previous_daily_avg": 6.17,
-      "acceleration": 0.65,
+      "previous_daily_avg": 6.33,
+      "acceleration": 0.63,
       "series_7d": [
-        7,
         3,
         7,
         9,
-        8,
-        3,
-        4
-      ]
-    },
-    {
-      "id": "restaurant_operations",
-      "label_fa": "عملیات رستوران",
-      "count_24h": 5,
-      "previous_daily_avg": 8.83,
-      "acceleration": 0.57,
-      "series_7d": [
-        5,
-        7,
-        1,
-        15,
-        17,
         9,
-        4
-      ]
-    },
-    {
-      "id": "delivery_drive_thru",
-      "label_fa": "دلیوری و درایو‌ثرو",
-      "count_24h": 14,
-      "previous_daily_avg": 26.67,
-      "acceleration": 0.53,
-      "series_7d": [
-        27,
-        13,
-        31,
-        34,
-        36,
-        19,
-        13
+        3,
+        4,
+        0
       ]
     },
     {
       "id": "consumer_behavior",
       "label_fa": "رفتار مصرف‌کننده",
-      "count_24h": 6,
+      "count_24h": 7,
       "previous_daily_avg": 12.33,
-      "acceleration": 0.49,
+      "acceleration": 0.57,
       "series_7d": [
-        17,
         10,
         20,
         11,
         6,
         10,
-        6
+        7,
+        0
+      ]
+    },
+    {
+      "id": "food_manufacturing",
+      "label_fa": "تولید صنایع غذایی",
+      "count_24h": 11,
+      "previous_daily_avg": 19.5,
+      "acceleration": 0.56,
+      "series_7d": [
+        13,
+        27,
+        18,
+        26,
+        11,
+        11,
+        0
+      ]
+    },
+    {
+      "id": "restaurant_operations",
+      "label_fa": "عملیات رستوران",
+      "count_24h": 4,
+      "previous_daily_avg": 9.0,
+      "acceleration": 0.44,
+      "series_7d": [
+        7,
+        1,
+        15,
+        17,
+        9,
+        4,
+        0
       ]
     },
     {
       "id": "retail_food",
       "label_fa": "خرده‌فروشی غذا",
       "count_24h": 4,
-      "previous_daily_avg": 9.5,
-      "acceleration": 0.42,
+      "previous_daily_avg": 9.67,
+      "acceleration": 0.41,
       "series_7d": [
-        10,
         8,
         8,
         10,
-        11,
+        12,
         10,
-        4
+        4,
+        0
+      ]
+    },
+    {
+      "id": "food_safety",
+      "label_fa": "ایمنی غذا",
+      "count_24h": 3,
+      "previous_daily_avg": 7.5,
+      "acceleration": 0.4,
+      "series_7d": [
+        7,
+        6,
+        10,
+        9,
+        4,
+        3,
+        0
       ]
     }
   ],
@@ -170,33 +170,49 @@
     {
       "id": "snappfood",
       "label_fa": "اسنپ‌فود",
-      "count_24h": 4,
+      "count_24h": 7,
       "previous_daily_avg": 2.0,
-      "acceleration": 2.0,
+      "acceleration": 3.5,
       "series_7d": [
-        8,
         0,
         0,
         0,
         4,
         0,
-        4
+        7,
+        0
       ]
     },
     {
       "id": "espressolab",
       "label_fa": "اسپرسولب",
-      "count_24h": 4,
+      "count_24h": 5,
       "previous_daily_avg": 4.0,
-      "acceleration": 1.0,
+      "acceleration": 1.25,
       "series_7d": [
-        1,
         0,
         0,
         5,
         4,
         14,
-        4
+        5,
+        0
+      ]
+    },
+    {
+      "id": "shake_shack",
+      "label_fa": "شیک شک",
+      "count_24h": 2,
+      "previous_daily_avg": 1.83,
+      "acceleration": 1.09,
+      "series_7d": [
+        0,
+        3,
+        3,
+        0,
+        1,
+        2,
+        0
       ]
     },
     {
@@ -206,61 +222,93 @@
       "previous_daily_avg": 3.17,
       "acceleration": 0.95,
       "series_7d": [
-        4,
         5,
         5,
         2,
         2,
         1,
-        3
+        3,
+        0
       ]
     },
     {
       "id": "wendys",
       "label_fa": "وندیز",
-      "count_24h": 2,
+      "count_24h": 3,
       "previous_daily_avg": 3.5,
-      "acceleration": 0.57,
+      "acceleration": 0.86,
       "series_7d": [
-        4,
         2,
         2,
         6,
         5,
         2,
-        2
+        3,
+        0
+      ]
+    },
+    {
+      "id": "pepsico",
+      "label_fa": "پپسی‌کو",
+      "count_24h": 2,
+      "previous_daily_avg": 2.83,
+      "acceleration": 0.71,
+      "series_7d": [
+        4,
+        3,
+        2,
+        3,
+        3,
+        2,
+        0
       ]
     },
     {
       "id": "starbucks",
       "label_fa": "استارباکس",
-      "count_24h": 2,
-      "previous_daily_avg": 5.83,
-      "acceleration": 0.34,
+      "count_24h": 3,
+      "previous_daily_avg": 6.0,
+      "acceleration": 0.5,
       "series_7d": [
-        2,
         5,
         8,
         11,
         8,
         2,
-        1
+        3,
+        0
       ]
     },
     {
       "id": "taco_bell",
       "label_fa": "تاکو بل",
-      "count_24h": 2,
+      "count_24h": 3,
       "previous_daily_avg": 10.67,
-      "acceleration": 0.19,
+      "acceleration": 0.28,
       "series_7d": [
-        11,
         8,
         4,
         17,
         19,
         5,
-        2
+        3,
+        0
+      ]
+    },
+    {
+      "id": "burger_king",
+      "label_fa": "برگر کینگ",
+      "count_24h": 2,
+      "previous_daily_avg": 7.5,
+      "acceleration": 0.27,
+      "series_7d": [
+        12,
+        8,
+        12,
+        4,
+        4,
+        2,
+        0
       ]
     }
   ],
@@ -268,29 +316,29 @@
     {
       "id": "iran_market",
       "label_fa": "بازار ایران",
-      "count_24h": 15,
+      "count_24h": 20,
       "series_7d": [
-        18,
         13,
-        18,
+        19,
         14,
-        18,
-        16,
-        14
+        20,
+        17,
+        20,
+        0
       ]
     },
     {
       "id": "restaurant_technology_ai",
       "label_fa": "فناوری رستوران و هوش مصنوعی",
-      "count_24h": 10,
+      "count_24h": 9,
       "series_7d": [
-        24,
         19,
         23,
         35,
         33,
         10,
-        7
+        9,
+        0
       ]
     },
     {
@@ -298,27 +346,27 @@
       "label_fa": "ایمنی غذا",
       "count_24h": 3,
       "series_7d": [
-        9,
         7,
         6,
         10,
         9,
         4,
-        3
+        3,
+        0
       ]
     },
     {
       "id": "restaurant_operations",
       "label_fa": "عملیات رستوران",
-      "count_24h": 5,
+      "count_24h": 4,
       "series_7d": [
-        5,
         7,
         1,
         15,
         17,
         9,
-        4
+        4,
+        0
       ]
     },
     {
@@ -326,15 +374,15 @@
       "label_fa": "بازاریابی و برندینگ",
       "count_24h": 3,
       "series_7d": [
-        5,
         6,
         12,
         8,
         11,
         12,
-        3
+        3,
+        0
       ]
     }
   ],
-  "radar_fa": "موضوع‌های رو به رشد: بسته‌بندی و طراحی بسته‌بندی، بسته‌بندی، رباتیک؛ برندهای پرتکرار: اسنپ‌فود، اسپرسولب، جنرال میلز."
+  "radar_fa": "موضوع‌های رو به رشد: بسته‌بندی، بسته‌بندی و طراحی بسته‌بندی، قانون‌گذاری و مقررات؛ برندهای پرتکرار: اسنپ‌فود، اسپرسولب، شیک شک."
 }
