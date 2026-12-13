@@ -1,56 +1,136 @@
 {
   "schema_version": "0.5",
-  "generated_at": "2026-12-12T22:24:55Z",
-  "articles_24h": 34,
-  "articles_previous_6d": 1037,
-  "images_24h": 9,
+  "generated_at": "2026-12-13T13:48:30Z",
+  "articles_24h": 48,
+  "articles_previous_6d": 981,
+  "images_24h": 7,
   "trending_topics": [
     {
-      "id": "food_safety",
-      "label_fa": "ایمنی غذا",
+      "id": "food cost",
+      "label_fa": "هزینه غذا",
       "count_24h": 3,
-      "previous_daily_avg": 6.17,
-      "acceleration": 0.49,
+      "previous_daily_avg": 1.0,
+      "acceleration": 3.0,
+      "series_7d": [
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "food_cost_pricing",
+      "label_fa": "هزینه غذا و قیمت‌گذاری",
+      "count_24h": 4,
+      "previous_daily_avg": 4.0,
+      "acceleration": 1.0,
       "series_7d": [
         3,
-        8,
-        11,
-        5,
         4,
+        7,
+        1,
         6,
-        3
+        1,
+        4
       ]
     },
     {
       "id": "supply_chain",
       "label_fa": "زنجیره تأمین",
-      "count_24h": 3,
-      "previous_daily_avg": 7.67,
-      "acceleration": 0.39,
+      "count_24h": 4,
+      "previous_daily_avg": 7.33,
+      "acceleration": 0.55,
       "series_7d": [
-        4,
         9,
         5,
         15,
         9,
         4,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "retail_food",
+      "label_fa": "خرده‌فروشی غذا",
+      "count_24h": 4,
+      "previous_daily_avg": 7.5,
+      "acceleration": 0.53,
+      "series_7d": [
+        10,
+        6,
+        10,
+        14,
+        3,
+        2,
         3
+      ]
+    },
+    {
+      "id": "consumer_behavior",
+      "label_fa": "رفتار مصرف‌کننده",
+      "count_24h": 5,
+      "previous_daily_avg": 10.17,
+      "acceleration": 0.49,
+      "series_7d": [
+        17,
+        16,
+        13,
+        6,
+        8,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "franchising",
+      "label_fa": "فرنچایز",
+      "count_24h": 4,
+      "previous_daily_avg": 12.67,
+      "acceleration": 0.32,
+      "series_7d": [
+        14,
+        20,
+        19,
+        7,
+        13,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "food_safety",
+      "label_fa": "ایمنی غذا",
+      "count_24h": 2,
+      "previous_daily_avg": 6.17,
+      "acceleration": 0.32,
+      "series_7d": [
+        8,
+        11,
+        5,
+        4,
+        6,
+        3,
+        2
       ]
     },
     {
       "id": "food_manufacturing",
       "label_fa": "تولید صنایع غذایی",
-      "count_24h": 6,
-      "previous_daily_avg": 16.83,
-      "acceleration": 0.36,
+      "count_24h": 5,
+      "previous_daily_avg": 16.17,
+      "acceleration": 0.31,
       "series_7d": [
-        15,
         20,
         23,
         24,
         14,
-        5,
-        6
+        6,
+        6,
+        3
       ]
     },
     {
@@ -60,129 +140,33 @@
       "previous_daily_avg": 6.83,
       "acceleration": 0.29,
       "series_7d": [
-        1,
         12,
         12,
         8,
         2,
         5,
-        2
-      ]
-    },
-    {
-      "id": "beverage",
-      "label_fa": "نوشیدنی",
-      "count_24h": 6,
-      "previous_daily_avg": 26.33,
-      "acceleration": 0.23,
-      "series_7d": [
-        15,
-        29,
-        30,
-        41,
-        26,
-        16,
-        6
+        3,
+        1
       ]
     },
     {
       "id": "food_industry",
       "label_fa": "صنعت غذا",
-      "count_24h": 22,
-      "previous_daily_avg": 114.5,
-      "acceleration": 0.19,
+      "count_24h": 30,
+      "previous_daily_avg": 107.83,
+      "acceleration": 0.28,
       "series_7d": [
-        98,
         124,
         164,
-        138,
+        139,
         94,
-        68,
-        22
-      ]
-    },
-    {
-      "id": "delivery_drive_thru",
-      "label_fa": "دلیوری و درایو‌ثرو",
-      "count_24h": 5,
-      "previous_daily_avg": 29.33,
-      "acceleration": 0.17,
-      "series_7d": [
-        35,
-        36,
-        40,
-        29,
-        20,
-        16,
-        5
-      ]
-    },
-    {
-      "id": "POS",
-      "label_fa": "سیستم فروش",
-      "count_24h": 2,
-      "previous_daily_avg": 15.5,
-      "acceleration": 0.13,
-      "series_7d": [
-        6,
-        19,
-        21,
-        18,
-        15,
-        14,
-        2
-      ]
-    },
-    {
-      "id": "regulation",
-      "label_fa": "قانون‌گذاری و مقررات",
-      "count_24h": 2,
-      "previous_daily_avg": 14.83,
-      "acceleration": 0.13,
-      "series_7d": [
-        15,
-        16,
-        20,
-        18,
-        10,
-        9,
-        2
-      ]
-    },
-    {
-      "id": "delivery",
-      "label_fa": "دلیوری",
-      "count_24h": 2,
-      "previous_daily_avg": 14.83,
-      "acceleration": 0.13,
-      "series_7d": [
-        13,
-        21,
-        21,
-        15,
-        10,
-        9,
-        2
+        69,
+        38,
+        15
       ]
     }
   ],
   "trending_brands": [
-    {
-      "id": "bey_pazari",
-      "label_fa": "بی‌پازاری",
-      "count_24h": 2,
-      "previous_daily_avg": 0.33,
-      "acceleration": 4.0,
-      "series_7d": [
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        2
-      ]
-    },
     {
       "id": "kraft_heinz",
       "label_fa": "کرفت هاینز",
@@ -190,77 +174,93 @@
       "previous_daily_avg": 1.67,
       "acceleration": 1.2,
       "series_7d": [
-        2,
         1,
         2,
         2,
         1,
+        2,
         2,
         2
+      ]
+    },
+    {
+      "id": "sunich",
+      "label_fa": "سن‌ایچ",
+      "count_24h": 2,
+      "previous_daily_avg": 2.0,
+      "acceleration": 1.0,
+      "series_7d": [
+        4,
+        5,
+        0,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "kfc",
+      "label_fa": "کی‌اف‌سی",
+      "count_24h": 3,
+      "previous_daily_avg": 3.33,
+      "acceleration": 0.9,
+      "series_7d": [
+        5,
+        6,
+        3,
+        4,
+        1,
+        3,
+        1
       ]
     },
     {
       "id": "pepsico",
       "label_fa": "پپسی‌کو",
       "count_24h": 3,
-      "previous_daily_avg": 3.67,
-      "acceleration": 0.82,
+      "previous_daily_avg": 4.0,
+      "acceleration": 0.75,
       "series_7d": [
-        3,
         2,
         0,
         8,
         8,
         1,
-        3
+        5,
+        1
       ]
     },
     {
-      "id": "kfc",
-      "label_fa": "کی‌اف‌سی",
+      "id": "burger_king",
+      "label_fa": "برگر کینگ",
       "count_24h": 2,
-      "previous_daily_avg": 3.33,
-      "acceleration": 0.6,
+      "previous_daily_avg": 6.5,
+      "acceleration": 0.31,
       "series_7d": [
-        1,
+        9,
+        12,
+        2,
         5,
-        6,
-        3,
-        4,
+        11,
         1,
-        2
+        1
       ]
     },
     {
       "id": "taco_bell",
       "label_fa": "تاکو بل",
       "count_24h": 2,
-      "previous_daily_avg": 7.5,
-      "acceleration": 0.27,
+      "previous_daily_avg": 7.17,
+      "acceleration": 0.28,
       "series_7d": [
-        4,
         5,
         14,
         8,
         9,
         5,
-        2
-      ]
-    },
-    {
-      "id": "doordash",
-      "label_fa": "دوردش",
-      "count_24h": 2,
-      "previous_daily_avg": 9.17,
-      "acceleration": 0.22,
-      "series_7d": [
         3,
-        15,
-        17,
-        9,
-        6,
-        5,
-        2
+        1
       ]
     }
   ],
@@ -268,57 +268,57 @@
     {
       "id": "iran_market",
       "label_fa": "بازار ایران",
-      "count_24h": 6,
+      "count_24h": 9,
       "series_7d": [
-        47,
         17,
         21,
-        18,
+        19,
         7,
         3,
+        8,
         6
       ]
     },
     {
       "id": "restaurant_technology_ai",
       "label_fa": "فناوری رستوران و هوش مصنوعی",
-      "count_24h": 3,
+      "count_24h": 4,
       "series_7d": [
-        16,
         28,
         36,
         24,
         22,
         22,
+        4,
         3
       ]
     },
     {
       "id": "food_cost_pricing",
       "label_fa": "هزینه غذا و قیمت‌گذاری",
-      "count_24h": 1,
+      "count_24h": 4,
       "series_7d": [
-        3,
         3,
         4,
         7,
         1,
-        5,
-        1
+        6,
+        1,
+        4
       ]
     },
     {
       "id": "food_safety",
       "label_fa": "ایمنی غذا",
-      "count_24h": 3,
+      "count_24h": 2,
       "series_7d": [
-        3,
         8,
         11,
         5,
         4,
         6,
-        3
+        3,
+        2
       ]
     },
     {
@@ -326,29 +326,15 @@
       "label_fa": "عملیات رستوران",
       "count_24h": 1,
       "series_7d": [
-        7,
         16,
         12,
         17,
         10,
         5,
-        1
-      ]
-    },
-    {
-      "id": "marketing_branding",
-      "label_fa": "بازاریابی و برندینگ",
-      "count_24h": 1,
-      "series_7d": [
-        6,
-        10,
-        13,
-        13,
-        7,
-        9,
+        1,
         1
       ]
     }
   ],
-  "radar_fa": "موضوع‌های رو به رشد: ایمنی غذا، زنجیره تأمین، تولید صنایع غذایی؛ برندهای پرتکرار: بی‌پازاری، کرفت هاینز، پپسی‌کو."
+  "radar_fa": "موضوع‌های رو به رشد: هزینه غذا، هزینه غذا و قیمت‌گذاری، زنجیره تأمین؛ برندهای پرتکرار: کرفت هاینز، سن‌ایچ، کی‌اف‌سی."
 }
