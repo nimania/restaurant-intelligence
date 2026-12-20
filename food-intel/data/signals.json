@@ -1,48 +1,16 @@
 {
   "schema_version": "0.5",
-  "generated_at": "2026-12-20T12:34:19Z",
-  "articles_24h": 49,
-  "articles_previous_6d": 1151,
-  "images_24h": 10,
+  "generated_at": "2026-12-20T19:36:11Z",
+  "articles_24h": 63,
+  "articles_previous_6d": 1154,
+  "images_24h": 12,
   "trending_topics": [
-    {
-      "id": "labor",
-      "label_fa": "نیروی انسانی",
-      "count_24h": 2,
-      "previous_daily_avg": 4.0,
-      "acceleration": 0.5,
-      "series_7d": [
-        3,
-        5,
-        7,
-        5,
-        3,
-        3,
-        0
-      ]
-    },
-    {
-      "id": "food_safety",
-      "label_fa": "ایمنی غذا",
-      "count_24h": 3,
-      "previous_daily_avg": 6.83,
-      "acceleration": 0.44,
-      "series_7d": [
-        12,
-        6,
-        6,
-        7,
-        8,
-        2,
-        2
-      ]
-    },
     {
       "id": "restaurant_operations",
       "label_fa": "عملیات رستوران",
-      "count_24h": 6,
-      "previous_daily_avg": 13.83,
-      "acceleration": 0.43,
+      "count_24h": 7,
+      "previous_daily_avg": 14.17,
+      "acceleration": 0.49,
       "series_7d": [
         10,
         8,
@@ -50,63 +18,15 @@
         21,
         13,
         7,
-        2
-      ]
-    },
-    {
-      "id": "menu",
-      "label_fa": "منو",
-      "count_24h": 6,
-      "previous_daily_avg": 14.33,
-      "acceleration": 0.42,
-      "series_7d": [
-        8,
-        8,
-        19,
-        23,
-        20,
-        8,
-        3
-      ]
-    },
-    {
-      "id": "menu_product_innovation",
-      "label_fa": "نوآوری منو و محصول",
-      "count_24h": 6,
-      "previous_daily_avg": 15.17,
-      "acceleration": 0.4,
-      "series_7d": [
-        10,
-        9,
-        19,
-        24,
-        21,
-        8,
-        3
-      ]
-    },
-    {
-      "id": "qsr_fast_food",
-      "label_fa": "فست‌فود و QSR",
-      "count_24h": 10,
-      "previous_daily_avg": 30.5,
-      "acceleration": 0.33,
-      "series_7d": [
-        34,
-        33,
-        37,
-        31,
-        32,
-        16,
-        5
+        6
       ]
     },
     {
       "id": "food_manufacturing",
       "label_fa": "تولید صنایع غذایی",
-      "count_24h": 7,
+      "count_24h": 10,
       "previous_daily_avg": 21.67,
-      "acceleration": 0.32,
+      "acceleration": 0.46,
       "series_7d": [
         23,
         26,
@@ -114,15 +34,127 @@
         21,
         25,
         6,
+        8
+      ]
+    },
+    {
+      "id": "labor",
+      "label_fa": "نیروی انسانی",
+      "count_24h": 2,
+      "previous_daily_avg": 4.33,
+      "acceleration": 0.46,
+      "series_7d": [
+        3,
+        5,
+        7,
+        5,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "food_safety",
+      "label_fa": "ایمنی غذا",
+      "count_24h": 3,
+      "previous_daily_avg": 7.17,
+      "acceleration": 0.42,
+      "series_7d": [
+        12,
+        6,
+        6,
+        7,
+        9,
+        3,
         3
+      ]
+    },
+    {
+      "id": "qsr_fast_food",
+      "label_fa": "فست‌فود و QSR",
+      "count_24h": 12,
+      "previous_daily_avg": 30.17,
+      "acceleration": 0.4,
+      "series_7d": [
+        34,
+        33,
+        37,
+        32,
+        32,
+        17,
+        7
+      ]
+    },
+    {
+      "id": "restaurant_industry",
+      "label_fa": "صنعت رستوران",
+      "count_24h": 10,
+      "previous_daily_avg": 24.83,
+      "acceleration": 0.4,
+      "series_7d": [
+        24,
+        23,
+        33,
+        29,
+        33,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "franchising",
+      "label_fa": "فرنچایز",
+      "count_24h": 5,
+      "previous_daily_avg": 12.83,
+      "acceleration": 0.39,
+      "series_7d": [
+        15,
+        15,
+        9,
+        15,
+        21,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "food_industry",
+      "label_fa": "صنعت غذا",
+      "count_24h": 41,
+      "previous_daily_avg": 130.0,
+      "acceleration": 0.32,
+      "series_7d": [
+        146,
+        143,
+        161,
+        161,
+        118,
+        55,
+        31
+      ]
+    },
+    {
+      "id": "beverage",
+      "label_fa": "نوشیدنی",
+      "count_24h": 9,
+      "previous_daily_avg": 28.5,
+      "acceleration": 0.32,
+      "series_7d": [
+        38,
+        29,
+        30,
+        34,
+        31,
+        8,
+        9
       ]
     },
     {
       "id": "supply_chain",
       "label_fa": "زنجیره تأمین",
       "count_24h": 2,
-      "previous_daily_avg": 6.5,
-      "acceleration": 0.31,
+      "previous_daily_avg": 6.33,
+      "acceleration": 0.32,
       "series_7d": [
         6,
         7,
@@ -130,38 +162,6 @@
         7,
         10,
         3,
-        0
-      ]
-    },
-    {
-      "id": "beverage",
-      "label_fa": "نوشیدنی",
-      "count_24h": 8,
-      "previous_daily_avg": 27.67,
-      "acceleration": 0.29,
-      "series_7d": [
-        37,
-        29,
-        30,
-        33,
-        30,
-        8,
-        5
-      ]
-    },
-    {
-      "id": "ingredients_rd",
-      "label_fa": "مواد اولیه و تحقیق‌وتوسعه",
-      "count_24h": 3,
-      "previous_daily_avg": 10.33,
-      "acceleration": 0.29,
-      "series_7d": [
-        13,
-        7,
-        17,
-        14,
-        8,
-        4,
         1
       ]
     }
@@ -171,7 +171,7 @@
       "id": "farmand",
       "label_fa": "فرمند",
       "count_24h": 2,
-      "previous_daily_avg": 0.17,
+      "previous_daily_avg": 0.33,
       "acceleration": 4.0,
       "series_7d": [
         0,
@@ -180,15 +180,15 @@
         0,
         0,
         2,
-        1
+        2
       ]
     },
     {
       "id": "caykur",
       "label_fa": "چای‌کور",
       "count_24h": 5,
-      "previous_daily_avg": 2.33,
-      "acceleration": 2.14,
+      "previous_daily_avg": 2.67,
+      "acceleration": 1.88,
       "series_7d": [
         0,
         3,
@@ -196,47 +196,47 @@
         5,
         3,
         4,
-        3
+        5
       ]
     },
     {
-      "id": "burger_king",
-      "label_fa": "برگر کینگ",
-      "count_24h": 4,
-      "previous_daily_avg": 7.33,
-      "acceleration": 0.55,
-      "series_7d": [
-        12,
-        11,
-        7,
-        4,
-        4,
-        5,
-        1
-      ]
-    },
-    {
-      "id": "doordash",
-      "label_fa": "دوردش",
+      "id": "kofteci_yusuf",
+      "label_fa": "کوفته‌چی یوسف",
       "count_24h": 2,
-      "previous_daily_avg": 5.5,
-      "acceleration": 0.36,
+      "previous_daily_avg": 3.0,
+      "acceleration": 0.67,
       "series_7d": [
-        6,
-        9,
-        6,
-        8,
+        0,
         1,
+        4,
+        8,
         2,
+        4,
         1
+      ]
+    },
+    {
+      "id": "kfc",
+      "label_fa": "کی‌اف‌سی",
+      "count_24h": 2,
+      "previous_daily_avg": 3.83,
+      "acceleration": 0.52,
+      "series_7d": [
+        4,
+        3,
+        5,
+        3,
+        6,
+        2,
+        2
       ]
     },
     {
       "id": "taco_bell",
       "label_fa": "تاکو بل",
-      "count_24h": 2,
+      "count_24h": 3,
       "previous_daily_avg": 6.67,
-      "acceleration": 0.3,
+      "acceleration": 0.45,
       "series_7d": [
         7,
         8,
@@ -244,23 +244,71 @@
         5,
         7,
         3,
+        3
+      ]
+    },
+    {
+      "id": "burger_king",
+      "label_fa": "برگر کینگ",
+      "count_24h": 3,
+      "previous_daily_avg": 7.0,
+      "acceleration": 0.43,
+      "series_7d": [
+        12,
+        11,
+        7,
+        5,
+        4,
+        5,
+        1
+      ]
+    },
+    {
+      "id": "dunkin",
+      "label_fa": "دانکین",
+      "count_24h": 2,
+      "previous_daily_avg": 5.17,
+      "acceleration": 0.39,
+      "series_7d": [
+        1,
+        2,
+        8,
+        12,
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "doordash",
+      "label_fa": "دوردش",
+      "count_24h": 2,
+      "previous_daily_avg": 5.33,
+      "acceleration": 0.38,
+      "series_7d": [
+        6,
+        9,
+        6,
+        8,
+        1,
+        2,
         2
       ]
     },
     {
-      "id": "starbucks",
-      "label_fa": "استارباکس",
+      "id": "general_mills",
+      "label_fa": "جنرال میلز",
       "count_24h": 2,
-      "previous_daily_avg": 7.17,
-      "acceleration": 0.28,
+      "previous_daily_avg": 8.33,
+      "acceleration": 0.24,
       "series_7d": [
-        7,
-        4,
-        9,
-        9,
-        10,
-        4,
-        1
+        2,
+        11,
+        6,
+        20,
+        8,
+        3,
+        2
       ]
     }
   ],
@@ -268,29 +316,29 @@
     {
       "id": "iran_market",
       "label_fa": "بازار ایران",
-      "count_24h": 8,
+      "count_24h": 11,
       "series_7d": [
-        56,
+        58,
         18,
-        38,
-        12,
+        39,
+        13,
         5,
         17,
-        3
+        7
       ]
     },
     {
       "id": "restaurant_technology_ai",
       "label_fa": "فناوری رستوران و هوش مصنوعی",
-      "count_24h": 7,
+      "count_24h": 6,
       "series_7d": [
         27,
         26,
         42,
         34,
-        22,
-        12,
-        3
+        23,
+        13,
+        4
       ]
     },
     {
@@ -330,15 +378,15 @@
         6,
         6,
         7,
-        8,
-        2,
-        2
+        9,
+        3,
+        3
       ]
     },
     {
       "id": "restaurant_operations",
       "label_fa": "عملیات رستوران",
-      "count_24h": 6,
+      "count_24h": 7,
       "series_7d": [
         10,
         8,
@@ -346,9 +394,9 @@
         21,
         13,
         7,
-        2
+        6
       ]
     }
   ],
-  "radar_fa": "موضوع‌های رو به رشد: نیروی انسانی، ایمنی غذا، عملیات رستوران؛ برندهای پرتکرار: فرمند، چای‌کور، برگر کینگ."
+  "radar_fa": "موضوع‌های رو به رشد: عملیات رستوران، تولید صنایع غذایی، نیروی انسانی؛ برندهای پرتکرار: فرمند، چای‌کور، کوفته‌چی یوسف."
 }
