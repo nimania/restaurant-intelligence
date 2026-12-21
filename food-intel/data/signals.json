@@ -1,80 +1,32 @@
 {
   "schema_version": "0.5",
-  "generated_at": "2026-12-21T00:35:50Z",
-  "articles_24h": 61,
-  "articles_previous_6d": 1172,
-  "images_24h": 10,
+  "generated_at": "2026-12-21T10:47:12Z",
+  "articles_24h": 55,
+  "articles_previous_6d": 1124,
+  "images_24h": 16,
   "trending_topics": [
     {
-      "id": "food_manufacturing",
-      "label_fa": "تولید صنایع غذایی",
-      "count_24h": 11,
-      "previous_daily_avg": 22.17,
-      "acceleration": 0.5,
+      "id": "pricing",
+      "label_fa": "قیمت‌گذاری",
+      "count_24h": 5,
+      "previous_daily_avg": 3.17,
+      "acceleration": 1.58,
       "series_7d": [
-        26,
-        31,
-        21,
-        26,
-        6,
-        11,
-        0
-      ]
-    },
-    {
-      "id": "restaurant_operations",
-      "label_fa": "عملیات رستوران",
-      "count_24h": 7,
-      "previous_daily_avg": 14.0,
-      "acceleration": 0.5,
-      "series_7d": [
-        8,
-        25,
-        21,
-        13,
-        7,
-        7,
-        0
-      ]
-    },
-    {
-      "id": "consumer_behavior",
-      "label_fa": "رفتار مصرف‌کننده",
-      "count_24h": 4,
-      "previous_daily_avg": 8.33,
-      "acceleration": 0.48,
-      "series_7d": [
-        5,
-        12,
-        11,
-        14,
-        1,
         4,
-        0
-      ]
-    },
-    {
-      "id": "beverage",
-      "label_fa": "نوشیدنی",
-      "count_24h": 12,
-      "previous_daily_avg": 28.67,
-      "acceleration": 0.42,
-      "series_7d": [
-        29,
-        30,
-        34,
-        31,
+        4,
+        2,
         8,
-        13,
-        0
+        1,
+        1,
+        4
       ]
     },
     {
       "id": "food_safety",
       "label_fa": "ایمنی غذا",
-      "count_24h": 3,
-      "previous_daily_avg": 7.17,
-      "acceleration": 0.42,
+      "count_24h": 9,
+      "previous_daily_avg": 6.17,
+      "acceleration": 1.46,
       "series_7d": [
         6,
         6,
@@ -82,31 +34,15 @@
         9,
         3,
         3,
-        0
-      ]
-    },
-    {
-      "id": "equipment_automation",
-      "label_fa": "تجهیزات و اتوماسیون",
-      "count_24h": 3,
-      "previous_daily_avg": 7.33,
-      "acceleration": 0.41,
-      "series_7d": [
-        8,
-        15,
-        7,
-        9,
-        1,
-        3,
-        0
+        8
       ]
     },
     {
       "id": "food_cost_pricing",
       "label_fa": "هزینه غذا و قیمت‌گذاری",
-      "count_24h": 2,
-      "previous_daily_avg": 5.0,
-      "acceleration": 0.4,
+      "count_24h": 5,
+      "previous_daily_avg": 4.83,
+      "acceleration": 1.03,
       "series_7d": [
         6,
         5,
@@ -114,55 +50,119 @@
         9,
         1,
         2,
-        0
+        4
       ]
     },
     {
-      "id": "restaurant_industry",
-      "label_fa": "صنعت رستوران",
-      "count_24h": 9,
-      "previous_daily_avg": 25.17,
-      "acceleration": 0.36,
+      "id": "consumer_behavior",
+      "label_fa": "رفتار مصرف‌کننده",
+      "count_24h": 5,
+      "previous_daily_avg": 8.33,
+      "acceleration": 0.6,
       "series_7d": [
+        5,
+        12,
+        11,
+        14,
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "supply_chain",
+      "label_fa": "زنجیره تأمین",
+      "count_24h": 3,
+      "previous_daily_avg": 5.5,
+      "acceleration": 0.55,
+      "series_7d": [
+        7,
+        6,
+        7,
+        10,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "food_manufacturing",
+      "label_fa": "تولید صنایع غذایی",
+      "count_24h": 11,
+      "previous_daily_avg": 20.5,
+      "acceleration": 0.54,
+      "series_7d": [
+        26,
+        31,
+        21,
+        26,
+        6,
+        13,
+        4
+      ]
+    },
+    {
+      "id": "labor",
+      "label_fa": "نیروی انسانی",
+      "count_24h": 2,
+      "previous_daily_avg": 4.5,
+      "acceleration": 0.44,
+      "series_7d": [
+        5,
+        7,
+        5,
+        3,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "restaurant_operations",
+      "label_fa": "عملیات رستوران",
+      "count_24h": 6,
+      "previous_daily_avg": 14.33,
+      "acceleration": 0.42,
+      "series_7d": [
+        8,
+        25,
+        21,
+        13,
+        7,
+        9,
+        3
+      ]
+    },
+    {
+      "id": "ingredients_rd",
+      "label_fa": "مواد اولیه و تحقیق‌وتوسعه",
+      "count_24h": 4,
+      "previous_daily_avg": 9.67,
+      "acceleration": 0.41,
+      "series_7d": [
+        7,
+        17,
+        14,
+        8,
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "regulation",
+      "label_fa": "قانون‌گذاری و مقررات",
+      "count_24h": 5,
+      "previous_daily_avg": 16.17,
+      "acceleration": 0.31,
+      "series_7d": [
+        15,
+        20,
         23,
-        33,
-        29,
-        33,
-        9,
-        9,
-        0
-      ]
-    },
-    {
-      "id": "food_industry",
-      "label_fa": "صنعت غذا",
-      "count_24h": 39,
-      "previous_daily_avg": 132.5,
-      "acceleration": 0.29,
-      "series_7d": [
-        143,
-        162,
-        162,
-        120,
-        57,
-        43,
-        0
-      ]
-    },
-    {
-      "id": "qsr_fast_food",
-      "label_fa": "فست‌فود و QSR",
-      "count_24h": 9,
-      "previous_daily_avg": 31.0,
-      "acceleration": 0.29,
-      "series_7d": [
-        33,
-        37,
-        32,
-        32,
         18,
-        9,
-        0
+        6,
+        1,
+        5
       ]
     }
   ],
@@ -170,9 +170,9 @@
     {
       "id": "caykur",
       "label_fa": "چای‌کور",
-      "count_24h": 8,
-      "previous_daily_avg": 2.67,
-      "acceleration": 3.0,
+      "count_24h": 4,
+      "previous_daily_avg": 3.5,
+      "acceleration": 1.14,
       "series_7d": [
         3,
         1,
@@ -180,31 +180,31 @@
         3,
         4,
         8,
-        0
+        1
       ]
     },
     {
-      "id": "chickfila",
-      "label_fa": "چیک‌فیل‌ای",
+      "id": "shake_shack",
+      "label_fa": "شیک شک",
       "count_24h": 2,
-      "previous_daily_avg": 2.67,
-      "acceleration": 0.75,
+      "previous_daily_avg": 3.5,
+      "acceleration": 0.57,
       "series_7d": [
-        2,
-        2,
-        5,
-        6,
+        1,
+        3,
+        12,
+        3,
         0,
         2,
-        0
+        1
       ]
     },
     {
       "id": "taco_bell",
       "label_fa": "تاکو بل",
-      "count_24h": 4,
-      "previous_daily_avg": 6.67,
-      "acceleration": 0.6,
+      "count_24h": 2,
+      "previous_daily_avg": 7.0,
+      "acceleration": 0.29,
       "series_7d": [
         8,
         10,
@@ -212,87 +212,23 @@
         7,
         3,
         4,
-        0
-      ]
-    },
-    {
-      "id": "sunich",
-      "label_fa": "سن‌ایچ",
-      "count_24h": 2,
-      "previous_daily_avg": 3.5,
-      "acceleration": 0.57,
-      "series_7d": [
-        2,
-        0,
-        0,
-        0,
-        4,
-        2,
-        0
-      ]
-    },
-    {
-      "id": "kfc",
-      "label_fa": "کی‌اف‌سی",
-      "count_24h": 2,
-      "previous_daily_avg": 3.83,
-      "acceleration": 0.52,
-      "series_7d": [
-        3,
-        5,
-        3,
-        6,
-        2,
-        2,
-        0
-      ]
-    },
-    {
-      "id": "doordash",
-      "label_fa": "دوردش",
-      "count_24h": 2,
-      "previous_daily_avg": 5.33,
-      "acceleration": 0.38,
-      "series_7d": [
-        9,
-        6,
-        8,
-        1,
-        2,
-        2,
-        0
-      ]
-    },
-    {
-      "id": "dunkin",
-      "label_fa": "دانکین",
-      "count_24h": 2,
-      "previous_daily_avg": 5.33,
-      "acceleration": 0.38,
-      "series_7d": [
-        2,
-        8,
-        12,
-        8,
-        1,
-        2,
-        0
+        1
       ]
     },
     {
       "id": "general_mills",
       "label_fa": "جنرال میلز",
       "count_24h": 2,
-      "previous_daily_avg": 8.33,
-      "acceleration": 0.24,
+      "previous_daily_avg": 8.67,
+      "acceleration": 0.23,
       "series_7d": [
         11,
         6,
         20,
         8,
         3,
-        2,
-        0
+        3,
+        1
       ]
     }
   ],
@@ -300,15 +236,15 @@
     {
       "id": "iran_market",
       "label_fa": "بازار ایران",
-      "count_24h": 9,
+      "count_24h": 11,
       "series_7d": [
         18,
-        40,
-        14,
+        41,
+        15,
         5,
         17,
-        12,
-        0
+        14,
+        6
       ]
     },
     {
@@ -319,16 +255,16 @@
         26,
         42,
         34,
-        23,
+        24,
         13,
-        6,
-        0
+        9,
+        2
       ]
     },
     {
       "id": "equipment_automation",
       "label_fa": "تجهیزات و اتوماسیون",
-      "count_24h": 3,
+      "count_24h": 1,
       "series_7d": [
         8,
         15,
@@ -342,7 +278,7 @@
     {
       "id": "food_cost_pricing",
       "label_fa": "هزینه غذا و قیمت‌گذاری",
-      "count_24h": 2,
+      "count_24h": 5,
       "series_7d": [
         6,
         5,
@@ -350,13 +286,13 @@
         9,
         1,
         2,
-        0
+        4
       ]
     },
     {
       "id": "food_safety",
       "label_fa": "ایمنی غذا",
-      "count_24h": 3,
+      "count_24h": 9,
       "series_7d": [
         6,
         6,
@@ -364,23 +300,23 @@
         9,
         3,
         3,
-        0
+        8
       ]
     },
     {
       "id": "restaurant_operations",
       "label_fa": "عملیات رستوران",
-      "count_24h": 7,
+      "count_24h": 6,
       "series_7d": [
         8,
         25,
         21,
         13,
         7,
-        7,
-        0
+        9,
+        3
       ]
     }
   ],
-  "radar_fa": "موضوع‌های رو به رشد: تولید صنایع غذایی، عملیات رستوران، رفتار مصرف‌کننده؛ برندهای پرتکرار: چای‌کور، چیک‌فیل‌ای، تاکو بل."
+  "radar_fa": "موضوع‌های رو به رشد: قیمت‌گذاری، ایمنی غذا، هزینه غذا و قیمت‌گذاری؛ برندهای پرتکرار: چای‌کور، شیک شک، تاکو بل."
 }
