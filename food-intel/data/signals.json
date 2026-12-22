@@ -1,16 +1,16 @@
 {
   "schema_version": "0.5",
-  "generated_at": "2026-12-22T10:33:05Z",
-  "articles_24h": 108,
-  "articles_previous_6d": 1054,
-  "images_24h": 38,
+  "generated_at": "2026-12-22T19:36:42Z",
+  "articles_24h": 128,
+  "articles_previous_6d": 1031,
+  "images_24h": 39,
   "trending_topics": [
     {
       "id": "sustainability",
       "label_fa": "پایداری",
-      "count_24h": 4,
+      "count_24h": 7,
       "previous_daily_avg": 0.83,
-      "acceleration": 4.8,
+      "acceleration": 8.4,
       "series_7d": [
         0,
         3,
@@ -18,15 +18,47 @@
         1,
         0,
         2,
+        6
+      ]
+    },
+    {
+      "id": "drive-thru",
+      "label_fa": "درایو‌ثرو",
+      "count_24h": 3,
+      "previous_daily_avg": 1.33,
+      "acceleration": 2.25,
+      "series_7d": [
+        1,
+        3,
+        1,
+        0,
+        1,
+        2,
         2
+      ]
+    },
+    {
+      "id": "loyalty",
+      "label_fa": "وفاداری مشتری",
+      "count_24h": 3,
+      "previous_daily_avg": 1.67,
+      "acceleration": 1.8,
+      "series_7d": [
+        3,
+        2,
+        3,
+        0,
+        0,
+        2,
+        3
       ]
     },
     {
       "id": "consumer_behavior",
       "label_fa": "رفتار مصرف‌کننده",
-      "count_24h": 20,
-      "previous_daily_avg": 8.83,
-      "acceleration": 2.26,
+      "count_24h": 16,
+      "previous_daily_avg": 11.0,
+      "acceleration": 1.45,
       "series_7d": [
         12,
         11,
@@ -34,79 +66,15 @@
         1,
         4,
         25,
-        5
-      ]
-    },
-    {
-      "id": "loyalty",
-      "label_fa": "وفاداری مشتری",
-      "count_24h": 2,
-      "previous_daily_avg": 1.33,
-      "acceleration": 1.5,
-      "series_7d": [
-        3,
-        2,
-        3,
-        0,
-        0,
-        2,
-        0
-      ]
-    },
-    {
-      "id": "labor",
-      "label_fa": "نیروی انسانی",
-      "count_24h": 6,
-      "previous_daily_avg": 4.5,
-      "acceleration": 1.33,
-      "series_7d": [
-        7,
-        5,
-        3,
-        4,
-        2,
-        8,
-        0
-      ]
-    },
-    {
-      "id": "drive-thru",
-      "label_fa": "درایو‌ثرو",
-      "count_24h": 2,
-      "previous_daily_avg": 1.5,
-      "acceleration": 1.33,
-      "series_7d": [
-        1,
-        3,
-        1,
-        0,
-        1,
-        2,
-        0
-      ]
-    },
-    {
-      "id": "delivery_drive_thru",
-      "label_fa": "دلیوری و درایو‌ثرو",
-      "count_24h": 20,
-      "previous_daily_avg": 18.0,
-      "acceleration": 1.11,
-      "series_7d": [
-        26,
-        26,
-        18,
-        5,
-        5,
-        32,
-        0
+        15
       ]
     },
     {
       "id": "food_safety",
       "label_fa": "ایمنی غذا",
-      "count_24h": 7,
+      "count_24h": 9,
       "previous_daily_avg": 6.33,
-      "acceleration": 1.11,
+      "acceleration": 1.42,
       "series_7d": [
         6,
         7,
@@ -114,64 +82,128 @@
         3,
         3,
         10,
-        5
+        8
       ]
     },
     {
-      "id": "restaurant_industry",
-      "label_fa": "صنعت رستوران",
-      "count_24h": 22,
-      "previous_daily_avg": 23.67,
-      "acceleration": 0.93,
+      "id": "qsr_fast_food",
+      "label_fa": "فست‌فود و QSR",
+      "count_24h": 31,
+      "previous_daily_avg": 28.0,
+      "acceleration": 1.11,
       "series_7d": [
+        37,
         33,
-        29,
-        33,
-        10,
-        11,
-        28,
-        3
-      ]
-    },
-    {
-      "id": "regulation",
-      "label_fa": "قانون‌گذاری و مقررات",
-      "count_24h": 13,
-      "previous_daily_avg": 14.67,
-      "acceleration": 0.89,
-      "series_7d": [
-        20,
-        23,
+        32,
         18,
-        6,
-        1,
-        23,
-        2
+        10,
+        36,
+        28
       ]
     },
     {
-      "id": "delivery",
-      "label_fa": "دلیوری",
-      "count_24h": 6,
-      "previous_daily_avg": 7.0,
-      "acceleration": 0.86,
+      "id": "retail_food",
+      "label_fa": "خرده‌فروشی غذا",
+      "count_24h": 10,
+      "previous_daily_avg": 9.0,
+      "acceleration": 1.11,
       "series_7d": [
         14,
+        14,
+        10,
         9,
+        2,
         6,
-        3,
+        9
+      ]
+    },
+    {
+      "id": "food_cost_pricing",
+      "label_fa": "هزینه غذا و قیمت‌گذاری",
+      "count_24h": 7,
+      "previous_daily_avg": 6.5,
+      "acceleration": 1.08,
+      "series_7d": [
+        5,
+        6,
+        9,
         1,
+        2,
+        16,
+        6
+      ]
+    },
+    {
+      "id": "franchising",
+      "label_fa": "فرنچایز",
+      "count_24h": 11,
+      "previous_daily_avg": 11.0,
+      "acceleration": 1.0,
+      "series_7d": [
+        9,
+        15,
+        21,
+        4,
+        4,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "marketing_branding",
+      "label_fa": "بازاریابی و برندینگ",
+      "count_24h": 8,
+      "previous_daily_avg": 8.0,
+      "acceleration": 1.0,
+      "series_7d": [
         8,
-        0
+        17,
+        7,
+        6,
+        2,
+        7,
+        8
       ]
     }
   ],
   "trending_brands": [
     {
+      "id": "tab_gida",
+      "label_fa": "تاب گیدا",
+      "count_24h": 6,
+      "previous_daily_avg": 0.67,
+      "acceleration": 9.0,
+      "series_7d": [
+        2,
+        0,
+        1,
+        0,
+        0,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "rbi",
+      "label_fa": "رستوران برندز اینترنشنال",
+      "count_24h": 3,
+      "previous_daily_avg": 0.33,
+      "acceleration": 6.0,
+      "series_7d": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        3
+      ]
+    },
+    {
       "id": "sutas",
       "label_fa": "سوتاش",
       "count_24h": 3,
-      "previous_daily_avg": 0.17,
+      "previous_daily_avg": 0.5,
       "acceleration": 6.0,
       "series_7d": [
         0,
@@ -180,31 +212,63 @@
         0,
         1,
         2,
-        1
+        3
       ]
     },
     {
-      "id": "tab_gida",
-      "label_fa": "تاب گیدا",
-      "count_24h": 2,
-      "previous_daily_avg": 0.67,
-      "acceleration": 3.0,
+      "id": "nestle",
+      "label_fa": "نستله",
+      "count_24h": 9,
+      "previous_daily_avg": 1.67,
+      "acceleration": 5.4,
       "series_7d": [
+        0,
+        4,
         2,
+        0,
+        2,
+        2,
+        8
+      ]
+    },
+    {
+      "id": "mars",
+      "label_fa": "مارس",
+      "count_24h": 2,
+      "previous_daily_avg": 0.33,
+      "acceleration": 4.0,
+      "series_7d": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "zarr_group",
+      "label_fa": "گروه صنعتی زر",
+      "count_24h": 2,
+      "previous_daily_avg": 0.17,
+      "acceleration": 4.0,
+      "series_7d": [
+        0,
+        0,
         0,
         1,
         0,
         0,
-        2,
-        1
+        2
       ]
     },
     {
       "id": "wendys",
       "label_fa": "وندیز",
-      "count_24h": 5,
-      "previous_daily_avg": 1.83,
-      "acceleration": 2.73,
+      "count_24h": 9,
+      "previous_daily_avg": 2.5,
+      "acceleration": 3.6,
       "series_7d": [
         4,
         2,
@@ -212,31 +276,31 @@
         2,
         1,
         4,
-        1
+        9
       ]
     },
     {
-      "id": "grubhub",
-      "label_fa": "گراب‌هاب",
-      "count_24h": 2,
-      "previous_daily_avg": 1.0,
-      "acceleration": 2.0,
+      "id": "burger_king",
+      "label_fa": "برگر کینگ",
+      "count_24h": 9,
+      "previous_daily_avg": 4.83,
+      "acceleration": 1.86,
       "series_7d": [
-        3,
-        2,
-        0,
-        0,
-        0,
-        2,
-        0
+        7,
+        5,
+        4,
+        6,
+        1,
+        7,
+        7
       ]
     },
     {
       "id": "mcdonalds",
       "label_fa": "مک‌دونالدز",
       "count_24h": 6,
-      "previous_daily_avg": 3.33,
-      "acceleration": 1.8,
+      "previous_daily_avg": 4.0,
+      "acceleration": 1.5,
       "series_7d": [
         2,
         3,
@@ -244,87 +308,23 @@
         2,
         0,
         8,
-        0
+        6
       ]
     },
     {
-      "id": "nestle",
-      "label_fa": "نستله",
-      "count_24h": 2,
-      "previous_daily_avg": 1.67,
-      "acceleration": 1.2,
-      "series_7d": [
-        0,
-        4,
-        2,
-        0,
-        2,
-        2,
-        1
-      ]
-    },
-    {
-      "id": "uber_eats",
-      "label_fa": "اوبر ایتس",
-      "count_24h": 4,
-      "previous_daily_avg": 3.5,
-      "acceleration": 1.14,
-      "series_7d": [
-        6,
-        2,
-        11,
-        0,
-        1,
-        5,
-        0
-      ]
-    },
-    {
-      "id": "burger_king",
-      "label_fa": "برگر کینگ",
+      "id": "doordash",
+      "label_fa": "دوردش",
       "count_24h": 5,
-      "previous_daily_avg": 5.33,
-      "acceleration": 0.94,
+      "previous_daily_avg": 3.67,
+      "acceleration": 1.36,
       "series_7d": [
-        7,
-        5,
-        4,
         6,
-        1,
-        7,
-        0
-      ]
-    },
-    {
-      "id": "chickfila",
-      "label_fa": "چیک‌فیل‌ای",
-      "count_24h": 3,
-      "previous_daily_avg": 3.33,
-      "acceleration": 0.9,
-      "series_7d": [
+        8,
         2,
-        5,
-        6,
-        0,
         2,
-        5,
-        1
-      ]
-    },
-    {
-      "id": "pepsico",
-      "label_fa": "پپسی‌کو",
-      "count_24h": 2,
-      "previous_daily_avg": 3.0,
-      "acceleration": 0.67,
-      "series_7d": [
-        7,
-        4,
-        4,
-        0,
         2,
-        1,
-        1
+        2,
+        4
       ]
     }
   ],
@@ -332,15 +332,15 @@
     {
       "id": "iran_market",
       "label_fa": "بازار ایران",
-      "count_24h": 6,
+      "count_24h": 9,
       "series_7d": [
         44,
-        18,
+        19,
         5,
         17,
-        17,
+        19,
         11,
-        3
+        7
       ]
     },
     {
@@ -354,13 +354,13 @@
         13,
         9,
         24,
-        3
+        18
       ]
     },
     {
       "id": "equipment_automation",
       "label_fa": "تجهیزات و اتوماسیون",
-      "count_24h": 4,
+      "count_24h": 6,
       "series_7d": [
         15,
         7,
@@ -368,13 +368,13 @@
         1,
         3,
         3,
-        1
+        4
       ]
     },
     {
       "id": "food_cost_pricing",
       "label_fa": "هزینه غذا و قیمت‌گذاری",
-      "count_24h": 5,
+      "count_24h": 7,
       "series_7d": [
         5,
         6,
@@ -382,13 +382,13 @@
         1,
         2,
         16,
-        1
+        6
       ]
     },
     {
       "id": "food_safety",
       "label_fa": "ایمنی غذا",
-      "count_24h": 7,
+      "count_24h": 9,
       "series_7d": [
         6,
         7,
@@ -396,13 +396,13 @@
         3,
         3,
         10,
-        5
+        8
       ]
     },
     {
       "id": "restaurant_operations",
       "label_fa": "عملیات رستوران",
-      "count_24h": 12,
+      "count_24h": 13,
       "series_7d": [
         25,
         21,
@@ -410,13 +410,13 @@
         7,
         9,
         19,
-        1
+        11
       ]
     },
     {
       "id": "marketing_branding",
       "label_fa": "بازاریابی و برندینگ",
-      "count_24h": 5,
+      "count_24h": 8,
       "series_7d": [
         8,
         17,
@@ -424,9 +424,9 @@
         6,
         2,
         7,
-        0
+        8
       ]
     }
   ],
-  "radar_fa": "موضوع‌های رو به رشد: پایداری، رفتار مصرف‌کننده، وفاداری مشتری؛ برندهای پرتکرار: سوتاش، تاب گیدا، وندیز."
+  "radar_fa": "موضوع‌های رو به رشد: پایداری، درایو‌ثرو، وفاداری مشتری؛ برندهای پرتکرار: تاب گیدا، رستوران برندز اینترنشنال، سوتاش."
 }
