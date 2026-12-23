@@ -1,24 +1,24 @@
 {
   "schema_version": "0.5",
-  "generated_at": "2026-12-23T01:48:43Z",
-  "articles_24h": 142,
-  "articles_previous_6d": 1018,
+  "generated_at": "2026-12-23T10:27:29Z",
+  "articles_24h": 109,
+  "articles_previous_6d": 1006,
   "images_24h": 45,
   "trending_topics": [
     {
-      "id": "sustainability",
-      "label_fa": "پایداری",
-      "count_24h": 5,
-      "previous_daily_avg": 1.17,
-      "acceleration": 4.29,
+      "id": "automation",
+      "label_fa": "اتوماسیون",
+      "count_24h": 2,
+      "previous_daily_avg": 0.83,
+      "acceleration": 2.4,
       "series_7d": [
-        3,
-        0,
         1,
         0,
-        2,
-        6,
-        0
+        1,
+        1,
+        1,
+        1,
+        1
       ]
     },
     {
@@ -40,48 +40,32 @@
     {
       "id": "food_safety",
       "label_fa": "ایمنی غذا",
-      "count_24h": 12,
-      "previous_daily_avg": 6.33,
-      "acceleration": 1.89,
+      "count_24h": 14,
+      "previous_daily_avg": 6.67,
+      "acceleration": 2.1,
       "series_7d": [
         7,
         9,
         3,
         3,
         10,
-        12,
-        0
+        15,
+        6
       ]
     },
     {
-      "id": "loyalty",
-      "label_fa": "وفاداری مشتری",
+      "id": "protein",
+      "label_fa": "پروتئین",
       "count_24h": 3,
-      "previous_daily_avg": 1.67,
-      "acceleration": 1.8,
+      "previous_daily_avg": 1.83,
+      "acceleration": 1.64,
       "series_7d": [
-        2,
+        4,
         3,
         0,
         0,
-        2,
+        1,
         3,
-        0
-      ]
-    },
-    {
-      "id": "franchising",
-      "label_fa": "فرنچایز",
-      "count_24h": 15,
-      "previous_daily_avg": 10.33,
-      "acceleration": 1.45,
-      "series_7d": [
-        15,
-        21,
-        4,
-        4,
-        11,
-        15,
         0
       ]
     },
@@ -89,100 +73,100 @@
       "id": "marketing_branding",
       "label_fa": "بازاریابی و برندینگ",
       "count_24h": 11,
-      "previous_daily_avg": 7.67,
-      "acceleration": 1.43,
+      "previous_daily_avg": 8.17,
+      "acceleration": 1.35,
       "series_7d": [
         17,
         7,
         6,
         2,
         7,
-        11,
-        0
+        13,
+        2
       ]
     },
     {
-      "id": "qsr_fast_food",
-      "label_fa": "فست‌فود و QSR",
-      "count_24h": 38,
-      "previous_daily_avg": 28.33,
-      "acceleration": 1.34,
+      "id": "loyalty",
+      "label_fa": "وفاداری مشتری",
+      "count_24h": 2,
+      "previous_daily_avg": 1.5,
+      "acceleration": 1.33,
       "series_7d": [
-        33,
-        32,
-        18,
-        10,
-        39,
-        40,
+        2,
+        3,
+        0,
+        0,
+        2,
+        3,
         0
       ]
     },
     {
-      "id": "protein",
-      "label_fa": "پروتئین",
+      "id": "branding",
+      "label_fa": "برندینگ",
       "count_24h": 3,
       "previous_daily_avg": 2.33,
       "acceleration": 1.29,
       "series_7d": [
-        4,
         3,
-        0,
-        0,
         1,
+        4,
+        0,
         3,
-        0
+        4,
+        1
       ]
     },
     {
-      "id": "regulation",
-      "label_fa": "قانون‌گذاری و مقررات",
-      "count_24h": 18,
-      "previous_daily_avg": 15.5,
-      "acceleration": 1.16,
+      "id": "ingredients_rd",
+      "label_fa": "مواد اولیه و تحقیق‌وتوسعه",
+      "count_24h": 11,
+      "previous_daily_avg": 8.67,
+      "acceleration": 1.27,
       "series_7d": [
-        23,
-        18,
-        6,
-        1,
-        24,
+        14,
+        8,
+        4,
+        3,
+        9,
+        11,
+        2
+      ]
+    },
+    {
+      "id": "restaurant_industry",
+      "label_fa": "صنعت رستوران",
+      "count_24h": 29,
+      "previous_daily_avg": 23.17,
+      "acceleration": 1.25,
+      "series_7d": [
+        29,
+        33,
+        10,
+        11,
+        29,
+        33,
+        4
+      ]
+    },
+    {
+      "id": "franchising",
+      "label_fa": "فرنچایز",
+      "count_24h": 13,
+      "previous_daily_avg": 10.67,
+      "acceleration": 1.22,
+      "series_7d": [
+        15,
+        21,
+        4,
+        4,
+        11,
         19,
         0
-      ]
-    },
-    {
-      "id": "consumer_behavior",
-      "label_fa": "رفتار مصرف‌کننده",
-      "count_24h": 13,
-      "previous_daily_avg": 11.83,
-      "acceleration": 1.1,
-      "series_7d": [
-        11,
-        14,
-        1,
-        4,
-        25,
-        17,
-        1
       ]
     }
   ],
   "trending_brands": [
-    {
-      "id": "tab_gida",
-      "label_fa": "تاب گیدا",
-      "count_24h": 7,
-      "previous_daily_avg": 0.83,
-      "acceleration": 8.4,
-      "series_7d": [
-        0,
-        1,
-        0,
-        0,
-        2,
-        7,
-        0
-      ]
-    },
     {
       "id": "rbi",
       "label_fa": "رستوران برندز اینترنشنال",
@@ -200,51 +184,19 @@
       ]
     },
     {
-      "id": "wendys",
-      "label_fa": "وندیز",
-      "count_24h": 11,
-      "previous_daily_avg": 2.67,
-      "acceleration": 4.12,
-      "series_7d": [
-        2,
-        2,
-        2,
-        1,
-        4,
-        12,
-        0
-      ]
-    },
-    {
-      "id": "minoo_group",
-      "label_fa": "گروه صنعتی مینو",
+      "id": "eti_turkey",
+      "label_fa": "اتی",
       "count_24h": 2,
-      "previous_daily_avg": 0.0,
+      "previous_daily_avg": 0.17,
       "acceleration": 4.0,
       "series_7d": [
         0,
         0,
         0,
+        1,
         0,
         0,
-        2,
-        0
-      ]
-    },
-    {
-      "id": "nestle",
-      "label_fa": "نستله",
-      "count_24h": 7,
-      "previous_daily_avg": 1.83,
-      "acceleration": 3.82,
-      "series_7d": [
-        4,
-        2,
-        0,
-        2,
-        2,
-        8,
-        0
+        2
       ]
     },
     {
@@ -264,27 +216,43 @@
       ]
     },
     {
-      "id": "sutas",
-      "label_fa": "سوتاش",
-      "count_24h": 2,
-      "previous_daily_avg": 0.67,
-      "acceleration": 3.0,
+      "id": "nestle",
+      "label_fa": "نستله",
+      "count_24h": 7,
+      "previous_daily_avg": 2.83,
+      "acceleration": 2.47,
       "series_7d": [
-        0,
-        0,
-        0,
-        1,
+        4,
         2,
-        3,
+        0,
+        2,
+        2,
+        11,
+        3
+      ]
+    },
+    {
+      "id": "wendys",
+      "label_fa": "وندیز",
+      "count_24h": 6,
+      "previous_daily_avg": 3.5,
+      "acceleration": 1.71,
+      "series_7d": [
+        2,
+        2,
+        2,
+        1,
+        4,
+        14,
         0
       ]
     },
     {
       "id": "mcdonalds",
       "label_fa": "مک‌دونالدز",
-      "count_24h": 9,
-      "previous_daily_avg": 3.83,
-      "acceleration": 2.35,
+      "count_24h": 4,
+      "previous_daily_avg": 4.67,
+      "acceleration": 0.86,
       "series_7d": [
         3,
         8,
@@ -296,33 +264,65 @@
       ]
     },
     {
-      "id": "burger_king",
-      "label_fa": "برگر کینگ",
-      "count_24h": 9,
-      "previous_daily_avg": 4.83,
-      "acceleration": 1.86,
+      "id": "shake_shack",
+      "label_fa": "شیک شک",
+      "count_24h": 3,
+      "previous_daily_avg": 3.67,
+      "acceleration": 0.82,
       "series_7d": [
-        5,
-        4,
-        6,
-        1,
-        7,
-        9,
+        12,
+        3,
+        0,
+        2,
+        2,
+        3,
         0
       ]
     },
     {
-      "id": "doordash",
-      "label_fa": "دوردش",
-      "count_24h": 5,
-      "previous_daily_avg": 3.67,
-      "acceleration": 1.36,
+      "id": "kfc",
+      "label_fa": "کی‌اف‌سی",
+      "count_24h": 3,
+      "previous_daily_avg": 4.0,
+      "acceleration": 0.75,
+      "series_7d": [
+        3,
+        6,
+        3,
+        2,
+        4,
+        7,
+        0
+      ]
+    },
+    {
+      "id": "kofteci_yusuf",
+      "label_fa": "کوفته‌چی یوسف",
+      "count_24h": 2,
+      "previous_daily_avg": 3.33,
+      "acceleration": 0.6,
       "series_7d": [
         8,
         2,
+        4,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "chickfila",
+      "label_fa": "چیک‌فیل‌ای",
+      "count_24h": 2,
+      "previous_daily_avg": 3.67,
+      "acceleration": 0.55,
+      "series_7d": [
+        5,
+        6,
+        0,
         2,
-        2,
-        2,
+        5,
         5,
         0
       ]
@@ -332,29 +332,29 @@
     {
       "id": "iran_market",
       "label_fa": "بازار ایران",
-      "count_24h": 10,
+      "count_24h": 5,
       "series_7d": [
-        20,
+        21,
         5,
         17,
-        21,
+        23,
         11,
-        13,
-        0
+        17,
+        2
       ]
     },
     {
       "id": "restaurant_technology_ai",
       "label_fa": "فناوری رستوران و هوش مصنوعی",
-      "count_24h": 21,
+      "count_24h": 18,
       "series_7d": [
         34,
         25,
         13,
         9,
         24,
-        24,
-        0
+        26,
+        3
       ]
     },
     {
@@ -368,49 +368,49 @@
         3,
         3,
         4,
-        0
+        2
       ]
     },
     {
       "id": "food_cost_pricing",
       "label_fa": "هزینه غذا و قیمت‌گذاری",
-      "count_24h": 6,
+      "count_24h": 3,
       "series_7d": [
         6,
         9,
         1,
         2,
         16,
-        7,
-        0
+        8,
+        1
       ]
     },
     {
       "id": "food_safety",
       "label_fa": "ایمنی غذا",
-      "count_24h": 12,
+      "count_24h": 14,
       "series_7d": [
         7,
         9,
         3,
         3,
         10,
-        12,
-        0
+        15,
+        6
       ]
     },
     {
       "id": "restaurant_operations",
       "label_fa": "عملیات رستوران",
-      "count_24h": 11,
+      "count_24h": 15,
       "series_7d": [
         21,
         13,
         7,
         9,
         19,
-        12,
-        0
+        20,
+        2
       ]
     },
     {
@@ -423,10 +423,10 @@
         6,
         2,
         7,
-        11,
-        0
+        13,
+        2
       ]
     }
   ],
-  "radar_fa": "موضوع‌های رو به رشد: پایداری، درایو‌ثرو، ایمنی غذا؛ برندهای پرتکرار: تاب گیدا، رستوران برندز اینترنشنال، وندیز."
+  "radar_fa": "موضوع‌های رو به رشد: اتوماسیون، درایو‌ثرو، ایمنی غذا؛ برندهای پرتکرار: رستوران برندز اینترنشنال، اتی، وینگ‌استاپ."
 }
