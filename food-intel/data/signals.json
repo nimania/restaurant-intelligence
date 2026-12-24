@@ -1,188 +1,172 @@
 {
   "schema_version": "0.5",
-  "generated_at": "2026-12-23T19:12:47Z",
-  "articles_24h": 121,
-  "articles_previous_6d": 975,
-  "images_24h": 37,
+  "generated_at": "2026-12-24T01:49:45Z",
+  "articles_24h": 122,
+  "articles_previous_6d": 994,
+  "images_24h": 33,
   "trending_topics": [
-    {
-      "id": "food_safety",
-      "label_fa": "ایمنی غذا",
-      "count_24h": 13,
-      "previous_daily_avg": 7.17,
-      "acceleration": 1.81,
-      "series_7d": [
-        7,
-        9,
-        3,
-        3,
-        10,
-        15,
-        8
-      ]
-    },
     {
       "id": "drive-thru",
       "label_fa": "درایو‌ثرو",
-      "count_24h": 3,
+      "count_24h": 4,
       "previous_daily_avg": 1.67,
-      "acceleration": 1.8,
+      "acceleration": 2.4,
       "series_7d": [
-        3,
         1,
         0,
         1,
         2,
         3,
-        3
-      ]
-    },
-    {
-      "id": "supply_chain",
-      "label_fa": "زنجیره تأمین",
-      "count_24h": 7,
-      "previous_daily_avg": 4.33,
-      "acceleration": 1.62,
-      "series_7d": [
-        7,
-        10,
-        3,
-        1,
-        3,
         4,
-        5
-      ]
-    },
-    {
-      "id": "food_manufacturing",
-      "label_fa": "تولید صنایع غذایی",
-      "count_24h": 23,
-      "previous_daily_avg": 16.17,
-      "acceleration": 1.42,
-      "series_7d": [
-        21,
-        27,
-        7,
-        13,
-        13,
-        17,
-        20
-      ]
-    },
-    {
-      "id": "restaurant_industry",
-      "label_fa": "صنعت رستوران",
-      "count_24h": 29,
-      "previous_daily_avg": 22.83,
-      "acceleration": 1.27,
-      "series_7d": [
-        29,
-        33,
-        10,
-        11,
-        29,
-        33,
-        19
+        0
       ]
     },
     {
       "id": "branding",
       "label_fa": "برندینگ",
-      "count_24h": 3,
-      "previous_daily_avg": 2.5,
-      "acceleration": 1.2,
+      "count_24h": 4,
+      "previous_daily_avg": 2.33,
+      "acceleration": 1.71,
       "series_7d": [
-        3,
         1,
         4,
         0,
         3,
         4,
-        3
+        4,
+        0
       ]
     },
     {
-      "id": "restaurant_operations",
-      "label_fa": "عملیات رستوران",
-      "count_24h": 16,
-      "previous_daily_avg": 13.83,
-      "acceleration": 1.16,
+      "id": "supply_chain",
+      "label_fa": "زنجیره تأمین",
+      "count_24h": 6,
+      "previous_daily_avg": 4.67,
+      "acceleration": 1.29,
       "series_7d": [
-        21,
-        13,
+        10,
+        3,
+        1,
+        3,
+        5,
+        6,
+        0
+      ]
+    },
+    {
+      "id": "food_manufacturing",
+      "label_fa": "تولید صنایع غذایی",
+      "count_24h": 20,
+      "previous_daily_avg": 17.0,
+      "acceleration": 1.18,
+      "series_7d": [
+        27,
         7,
-        9,
-        19,
-        20,
-        10
+        13,
+        13,
+        18,
+        26,
+        0
       ]
     },
     {
-      "id": "franchising",
-      "label_fa": "فرنچایز",
-      "count_24h": 11,
-      "previous_daily_avg": 11.67,
-      "acceleration": 0.94,
-      "series_7d": [
-        15,
-        21,
-        4,
-        4,
-        11,
-        19,
-        7
-      ]
-    },
-    {
-      "id": "marketing_branding",
-      "label_fa": "بازاریابی و برندینگ",
-      "count_24h": 8,
-      "previous_daily_avg": 8.83,
-      "acceleration": 0.91,
+      "id": "delivery_drive_thru",
+      "label_fa": "دلیوری و درایو‌ثرو",
+      "count_24h": 17,
+      "previous_daily_avg": 16.67,
+      "acceleration": 1.02,
       "series_7d": [
         18,
-        7,
+        5,
+        5,
+        33,
+        13,
+        18,
+        0
+      ]
+    },
+    {
+      "id": "qsr_fast_food",
+      "label_fa": "فست‌فود و QSR",
+      "count_24h": 30,
+      "previous_daily_avg": 29.83,
+      "acceleration": 1.01,
+      "series_7d": [
+        32,
+        18,
+        10,
+        39,
+        47,
+        30,
+        0
+      ]
+    },
+    {
+      "id": "restaurant_technology_ai",
+      "label_fa": "فناوری رستوران و هوش مصنوعی",
+      "count_24h": 22,
+      "previous_daily_avg": 22.0,
+      "acceleration": 1.0,
+      "series_7d": [
+        25,
+        13,
+        9,
+        24,
+        28,
+        23,
+        0
+      ]
+    },
+    {
+      "id": "sustainability",
+      "label_fa": "پایداری",
+      "count_24h": 2,
+      "previous_daily_avg": 2.0,
+      "acceleration": 1.0,
+      "series_7d": [
+        0,
+        1,
+        0,
+        2,
         6,
         2,
-        7,
-        14,
-        6
+        0
       ]
     },
     {
-      "id": "consumer_behavior",
-      "label_fa": "رفتار مصرف‌کننده",
-      "count_24h": 11,
-      "previous_daily_avg": 12.33,
-      "acceleration": 0.89,
+      "id": "restaurant_industry",
+      "label_fa": "صنعت رستوران",
+      "count_24h": 23,
+      "previous_daily_avg": 24.17,
+      "acceleration": 0.95,
       "series_7d": [
+        33,
+        10,
         11,
-        14,
-        1,
-        4,
+        29,
+        33,
         25,
+        0
+      ]
+    },
+    {
+      "id": "POS",
+      "label_fa": "سیستم فروش",
+      "count_24h": 10,
+      "previous_daily_avg": 10.5,
+      "acceleration": 0.95,
+      "series_7d": [
         18,
-        10
+        3,
+        2,
+        7,
+        12,
+        10,
+        0
       ]
     }
   ],
   "trending_brands": [
-    {
-      "id": "minoo_group",
-      "label_fa": "گروه صنعتی مینو",
-      "count_24h": 3,
-      "previous_daily_avg": 0.67,
-      "acceleration": 4.5,
-      "series_7d": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        4,
-        3
-      ]
-    },
     {
       "id": "tat_gida",
       "label_fa": "تات گیدا",
@@ -194,57 +178,121 @@
         0,
         0,
         0,
-        0,
         1,
-        2
-      ]
-    },
-    {
-      "id": "eti_turkey",
-      "label_fa": "اتی",
-      "count_24h": 2,
-      "previous_daily_avg": 0.17,
-      "acceleration": 4.0,
-      "series_7d": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        2
-      ]
-    },
-    {
-      "id": "nestle",
-      "label_fa": "نستله",
-      "count_24h": 10,
-      "previous_daily_avg": 3.0,
-      "acceleration": 3.33,
-      "series_7d": [
-        4,
         2,
-        0,
-        2,
-        2,
-        11,
-        7
+        0
       ]
     },
     {
       "id": "wendys",
       "label_fa": "وندیز",
       "count_24h": 9,
-      "previous_daily_avg": 3.67,
-      "acceleration": 2.45,
+      "previous_daily_avg": 4.17,
+      "acceleration": 2.16,
       "series_7d": [
-        2,
         2,
         2,
         1,
         4,
         14,
-        6
+        9,
+        0
+      ]
+    },
+    {
+      "id": "sutas",
+      "label_fa": "سوتاش",
+      "count_24h": 2,
+      "previous_daily_avg": 1.0,
+      "acceleration": 2.0,
+      "series_7d": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "wingstop",
+      "label_fa": "وینگ‌استاپ",
+      "count_24h": 2,
+      "previous_daily_avg": 1.0,
+      "acceleration": 2.0,
+      "series_7d": [
+        3,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "nestle",
+      "label_fa": "نستله",
+      "count_24h": 6,
+      "previous_daily_avg": 3.67,
+      "acceleration": 1.64,
+      "series_7d": [
+        2,
+        0,
+        2,
+        2,
+        11,
+        8,
+        0
+      ]
+    },
+    {
+      "id": "doordash",
+      "label_fa": "دوردش",
+      "count_24h": 5,
+      "previous_daily_avg": 3.33,
+      "acceleration": 1.5,
+      "series_7d": [
+        2,
+        2,
+        2,
+        2,
+        5,
+        5,
+        0
+      ]
+    },
+    {
+      "id": "minoo_group",
+      "label_fa": "گروه صنعتی مینو",
+      "count_24h": 2,
+      "previous_daily_avg": 1.33,
+      "acceleration": 1.5,
+      "series_7d": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        5,
+        0
+      ]
+    },
+    {
+      "id": "uber_eats",
+      "label_fa": "اوبر ایتس",
+      "count_24h": 5,
+      "previous_daily_avg": 4.0,
+      "acceleration": 1.25,
+      "series_7d": [
+        11,
+        0,
+        1,
+        5,
+        4,
+        6,
+        0
       ]
     },
     {
@@ -254,77 +302,29 @@
       "previous_daily_avg": 5.0,
       "acceleration": 1.2,
       "series_7d": [
-        3,
         8,
         2,
         0,
         8,
         9,
-        6
+        6,
+        0
       ]
     },
     {
-      "id": "doordash",
-      "label_fa": "دوردش",
-      "count_24h": 3,
-      "previous_daily_avg": 3.5,
-      "acceleration": 0.86,
+      "id": "popeyes",
+      "label_fa": "پاپایز",
+      "count_24h": 2,
+      "previous_daily_avg": 1.67,
+      "acceleration": 1.2,
       "series_7d": [
-        8,
-        2,
-        2,
-        2,
-        2,
-        5,
-        3
-      ]
-    },
-    {
-      "id": "starbucks",
-      "label_fa": "استارباکس",
-      "count_24h": 5,
-      "previous_daily_avg": 6.17,
-      "acceleration": 0.81,
-      "series_7d": [
-        9,
-        10,
-        4,
         1,
-        6,
-        6,
-        5
-      ]
-    },
-    {
-      "id": "uber_eats",
-      "label_fa": "اوبر ایتس",
-      "count_24h": 3,
-      "previous_daily_avg": 4.0,
-      "acceleration": 0.75,
-      "series_7d": [
         2,
-        11,
+        1,
+        2,
         0,
-        1,
-        5,
-        4,
-        3
-      ]
-    },
-    {
-      "id": "dunkin",
-      "label_fa": "دانکین",
-      "count_24h": 3,
-      "previous_daily_avg": 4.5,
-      "acceleration": 0.67,
-      "series_7d": [
-        12,
-        8,
         2,
-        2,
-        2,
-        2,
-        2
+        0
       ]
     }
   ],
@@ -332,29 +332,29 @@
     {
       "id": "iran_market",
       "label_fa": "بازار ایران",
-      "count_24h": 7,
+      "count_24h": 6,
       "series_7d": [
-        22,
         5,
         17,
-        24,
+        26,
         11,
-        21,
-        5
+        25,
+        8,
+        1
       ]
     },
     {
       "id": "restaurant_technology_ai",
       "label_fa": "فناوری رستوران و هوش مصنوعی",
-      "count_24h": 19,
+      "count_24h": 22,
       "series_7d": [
-        35,
         25,
         13,
         9,
         24,
-        27,
-        15
+        28,
+        23,
+        0
       ]
     },
     {
@@ -362,71 +362,71 @@
       "label_fa": "تجهیزات و اتوماسیون",
       "count_24h": 4,
       "series_7d": [
-        7,
         9,
         1,
         3,
         3,
         4,
-        4
+        4,
+        0
       ]
     },
     {
       "id": "food_cost_pricing",
       "label_fa": "هزینه غذا و قیمت‌گذاری",
-      "count_24h": 5,
+      "count_24h": 4,
       "series_7d": [
-        6,
         9,
         1,
         2,
         16,
         9,
-        4
+        5,
+        0
       ]
     },
     {
       "id": "food_safety",
       "label_fa": "ایمنی غذا",
-      "count_24h": 13,
+      "count_24h": 7,
       "series_7d": [
-        7,
         9,
         3,
         3,
         10,
-        15,
-        8
+        17,
+        8,
+        0
       ]
     },
     {
       "id": "restaurant_operations",
       "label_fa": "عملیات رستوران",
-      "count_24h": 16,
+      "count_24h": 14,
       "series_7d": [
-        21,
         13,
         7,
         9,
         19,
         20,
-        10
+        16,
+        0
       ]
     },
     {
       "id": "marketing_branding",
       "label_fa": "بازاریابی و برندینگ",
-      "count_24h": 8,
+      "count_24h": 7,
       "series_7d": [
-        18,
         7,
         6,
         2,
         7,
-        14,
-        6
+        15,
+        7,
+        0
       ]
     }
   ],
-  "radar_fa": "موضوع‌های رو به رشد: ایمنی غذا، درایو‌ثرو، زنجیره تأمین؛ برندهای پرتکرار: گروه صنعتی مینو، تات گیدا، اتی."
+  "radar_fa": "موضوع‌های رو به رشد: درایو‌ثرو، برندینگ، زنجیره تأمین؛ برندهای پرتکرار: تات گیدا، وندیز، سوتاش."
 }
