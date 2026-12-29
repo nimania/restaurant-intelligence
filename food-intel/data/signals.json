@@ -1,16 +1,16 @@
 {
   "schema_version": "0.5",
-  "generated_at": "2026-12-29T07:24:18Z",
-  "articles_24h": 84,
-  "articles_previous_6d": 835,
-  "images_24h": 19,
+  "generated_at": "2026-12-29T17:34:37Z",
+  "articles_24h": 92,
+  "articles_previous_6d": 778,
+  "images_24h": 17,
   "trending_topics": [
     {
       "id": "protein",
       "label_fa": "پروتئین",
-      "count_24h": 2,
-      "previous_daily_avg": 0.83,
-      "acceleration": 2.4,
+      "count_24h": 4,
+      "previous_daily_avg": 0.67,
+      "acceleration": 6.0,
       "series_7d": [
         0,
         1,
@@ -18,63 +18,79 @@
         0,
         0,
         3,
-        0
+        3
       ]
     },
     {
-      "id": "POS",
-      "label_fa": "سیستم فروش",
+      "id": "retail_food",
+      "label_fa": "خرده‌فروشی غذا",
       "count_24h": 10,
-      "previous_daily_avg": 5.5,
-      "acceleration": 1.82,
+      "previous_daily_avg": 5.0,
+      "acceleration": 2.0,
       "series_7d": [
-        12,
-        4,
-        3,
-        1,
-        2,
-        11,
-        0
-      ]
-    },
-    {
-      "id": "labor",
-      "label_fa": "نیروی انسانی",
-      "count_24h": 3,
-      "previous_daily_avg": 2.0,
-      "acceleration": 1.5,
-      "series_7d": [
-        2,
-        0,
-        4,
-        1,
-        1,
-        3,
-        0
-      ]
-    },
-    {
-      "id": "equipment_automation",
-      "label_fa": "تجهیزات و اتوماسیون",
-      "count_24h": 3,
-      "previous_daily_avg": 2.33,
-      "acceleration": 1.29,
-      "series_7d": [
+        9,
+        6,
         5,
-        3,
-        3,
-        0,
-        0,
         4,
-        0
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "menu",
+      "label_fa": "منو",
+      "count_24h": 15,
+      "previous_daily_avg": 7.67,
+      "acceleration": 1.96,
+      "series_7d": [
+        8,
+        6,
+        6,
+        5,
+        9,
+        10,
+        14
+      ]
+    },
+    {
+      "id": "menu_product_innovation",
+      "label_fa": "نوآوری منو و محصول",
+      "count_24h": 15,
+      "previous_daily_avg": 8.0,
+      "acceleration": 1.88,
+      "series_7d": [
+        9,
+        6,
+        6,
+        6,
+        9,
+        10,
+        14
+      ]
+    },
+    {
+      "id": "delivery",
+      "label_fa": "دلیوری",
+      "count_24h": 5,
+      "previous_daily_avg": 3.17,
+      "acceleration": 1.58,
+      "series_7d": [
+        6,
+        2,
+        6,
+        2,
+        2,
+        4,
+        2
       ]
     },
     {
       "id": "fast_casual",
       "label_fa": "فست‌کژوال",
-      "count_24h": 4,
-      "previous_daily_avg": 3.83,
-      "acceleration": 1.04,
+      "count_24h": 5,
+      "previous_daily_avg": 3.33,
+      "acceleration": 1.5,
       "series_7d": [
         7,
         2,
@@ -82,110 +98,78 @@
         3,
         0,
         5,
-        0
-      ]
-    },
-    {
-      "id": "ingredients_rd",
-      "label_fa": "مواد اولیه و تحقیق‌وتوسعه",
-      "count_24h": 5,
-      "previous_daily_avg": 5.0,
-      "acceleration": 1.0,
-      "series_7d": [
-        5,
-        3,
-        4,
-        2,
-        2,
-        9,
-        0
-      ]
-    },
-    {
-      "id": "restaurant_technology_ai",
-      "label_fa": "فناوری رستوران و هوش مصنوعی",
-      "count_24h": 15,
-      "previous_daily_avg": 15.83,
-      "acceleration": 0.95,
-      "series_7d": [
-        27,
-        15,
-        14,
-        4,
-        10,
-        21,
-        0
+        5
       ]
     },
     {
       "id": "labor_management",
       "label_fa": "نیروی انسانی و مدیریت",
       "count_24h": 5,
-      "previous_daily_avg": 5.5,
-      "acceleration": 0.91,
+      "previous_daily_avg": 4.5,
+      "acceleration": 1.11,
       "series_7d": [
         7,
         2,
         6,
         4,
         3,
-        5,
-        0
+        6,
+        4
       ]
     },
     {
-      "id": "regulation",
-      "label_fa": "قانون‌گذاری و مقررات",
-      "count_24h": 9,
-      "previous_daily_avg": 11.67,
-      "acceleration": 0.77,
+      "id": "labor",
+      "label_fa": "نیروی انسانی",
+      "count_24h": 2,
+      "previous_daily_avg": 1.83,
+      "acceleration": 1.09,
       "series_7d": [
-        14,
-        9,
-        7,
-        5,
-        3,
-        19,
-        0
+        2,
+        0,
+        4,
+        1,
+        1,
+        4,
+        1
       ]
     },
     {
-      "id": "AI",
-      "label_fa": "هوش مصنوعی",
-      "count_24h": 25,
-      "previous_daily_avg": 33.5,
-      "acceleration": 0.75,
+      "id": "beverage",
+      "label_fa": "نوشیدنی",
+      "count_24h": 19,
+      "previous_daily_avg": 18.67,
+      "acceleration": 1.02,
       "series_7d": [
-        51,
-        40,
-        22,
-        19,
+        16,
+        18,
+        20,
+        31,
         12,
-        34,
-        0
+        19,
+        13
+      ]
+    },
+    {
+      "id": "restaurant_operations",
+      "label_fa": "عملیات رستوران",
+      "count_24h": 11,
+      "previous_daily_avg": 11.17,
+      "acceleration": 0.99,
+      "series_7d": [
+        18,
+        7,
+        7,
+        10,
+        10,
+        10,
+        10
       ]
     }
   ],
   "trending_brands": [
     {
-      "id": "kalleh",
-      "label_fa": "کاله",
-      "count_24h": 5,
-      "previous_daily_avg": 0.0,
-      "acceleration": 10.0,
-      "series_7d": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        5,
-        0
-      ]
-    },
-    {
-      "id": "dogus_cay",
-      "label_fa": "دوغوش چای",
+      "id": "behnoush",
+      "label_fa": "بهنوش",
       "count_24h": 2,
       "previous_daily_avg": 0.0,
       "acceleration": 4.0,
@@ -195,15 +179,15 @@
         0,
         0,
         0,
-        2,
-        0
+        0,
+        2
       ]
     },
     {
       "id": "pinar",
       "label_fa": "پینار",
-      "count_24h": 3,
-      "previous_daily_avg": 1.0,
+      "count_24h": 4,
+      "previous_daily_avg": 1.33,
       "acceleration": 3.0,
       "series_7d": [
         1,
@@ -212,119 +196,135 @@
         1,
         1,
         4,
-        0
+        3
       ]
     },
     {
-      "id": "par_technology",
-      "label_fa": "پار تکنولوژی",
+      "id": "wingstop",
+      "label_fa": "وینگ‌استاپ",
       "count_24h": 2,
       "previous_daily_avg": 0.67,
       "acceleration": 3.0,
       "series_7d": [
-        1,
-        1,
-        0,
-        0,
-        0,
         3,
-        0
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
       ]
     },
     {
-      "id": "kofteci_yusuf",
-      "label_fa": "کوفته‌چی یوسف",
-      "count_24h": 2,
-      "previous_daily_avg": 0.83,
+      "id": "chipotle",
+      "label_fa": "چیپوتله",
+      "count_24h": 4,
+      "previous_daily_avg": 1.67,
       "acceleration": 2.4,
       "series_7d": [
-        2,
-        2,
-        0,
-        0,
-        0,
-        2,
-        0
-      ]
-    },
-    {
-      "id": "kraft_heinz",
-      "label_fa": "کرفت هاینز",
-      "count_24h": 4,
-      "previous_daily_avg": 2.17,
-      "acceleration": 1.85,
-      "series_7d": [
-        4,
-        2,
-        0,
         3,
         1,
-        4,
-        0
-      ]
-    },
-    {
-      "id": "pepsico",
-      "label_fa": "پپسی‌کو",
-      "count_24h": 2,
-      "previous_daily_avg": 1.17,
-      "acceleration": 1.71,
-      "series_7d": [
+        2,
+        3,
         0,
         1,
-        0,
-        1,
-        0,
-        4,
-        0
-      ]
-    },
-    {
-      "id": "popeyes",
-      "label_fa": "پاپایز",
-      "count_24h": 2,
-      "previous_daily_avg": 1.5,
-      "acceleration": 1.33,
-      "series_7d": [
-        2,
-        2,
-        4,
-        0,
-        1,
-        2,
-        0
+        4
       ]
     },
     {
       "id": "uber_eats",
       "label_fa": "اوبر ایتس",
-      "count_24h": 3,
-      "previous_daily_avg": 2.83,
-      "acceleration": 1.06,
+      "count_24h": 5,
+      "previous_daily_avg": 2.33,
+      "acceleration": 2.14,
       "series_7d": [
         6,
         0,
         4,
         3,
         1,
-        3,
-        0
+        4,
+        1
+      ]
+    },
+    {
+      "id": "zarr_group",
+      "label_fa": "گروه صنعتی زر",
+      "count_24h": 2,
+      "previous_daily_avg": 1.33,
+      "acceleration": 1.5,
+      "series_7d": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        4,
+        1
       ]
     },
     {
       "id": "chickfila",
       "label_fa": "چیک‌فیل‌ای",
       "count_24h": 2,
-      "previous_daily_avg": 2.17,
-      "acceleration": 0.92,
+      "previous_daily_avg": 2.0,
+      "acceleration": 1.0,
       "series_7d": [
         3,
         1,
         1,
         1,
         2,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "wendys",
+      "label_fa": "وندیز",
+      "count_24h": 3,
+      "previous_daily_avg": 3.5,
+      "acceleration": 0.86,
+      "series_7d": [
+        9,
+        4,
+        2,
+        1,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "taco_bell",
+      "label_fa": "تاکو بل",
+      "count_24h": 3,
+      "previous_daily_avg": 4.33,
+      "acceleration": 0.69,
+      "series_7d": [
+        8,
+        4,
         3,
-        0
+        3,
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "id": "mcdonalds",
+      "label_fa": "مک‌دونالدز",
+      "count_24h": 3,
+      "previous_daily_avg": 5.0,
+      "acceleration": 0.6,
+      "series_7d": [
+        6,
+        6,
+        1,
+        6,
+        5,
+        7,
+        2
       ]
     }
   ],
@@ -332,21 +332,21 @@
     {
       "id": "iran_market",
       "label_fa": "بازار ایران",
-      "count_24h": 16,
+      "count_24h": 13,
       "series_7d": [
         30,
         9,
         13,
         12,
         8,
-        20,
-        0
+        24,
+        8
       ]
     },
     {
       "id": "restaurant_technology_ai",
       "label_fa": "فناوری رستوران و هوش مصنوعی",
-      "count_24h": 15,
+      "count_24h": 11,
       "series_7d": [
         27,
         15,
@@ -354,13 +354,13 @@
         4,
         10,
         21,
-        0
+        9
       ]
     },
     {
       "id": "equipment_automation",
       "label_fa": "تجهیزات و اتوماسیون",
-      "count_24h": 3,
+      "count_24h": 1,
       "series_7d": [
         5,
         3,
@@ -374,7 +374,7 @@
     {
       "id": "food_cost_pricing",
       "label_fa": "هزینه غذا و قیمت‌گذاری",
-      "count_24h": 3,
+      "count_24h": 2,
       "series_7d": [
         7,
         5,
@@ -382,7 +382,7 @@
         16,
         7,
         3,
-        0
+        2
       ]
     },
     {
@@ -402,7 +402,7 @@
     {
       "id": "restaurant_operations",
       "label_fa": "عملیات رستوران",
-      "count_24h": 6,
+      "count_24h": 11,
       "series_7d": [
         18,
         7,
@@ -410,13 +410,13 @@
         10,
         10,
         10,
-        0
+        10
       ]
     },
     {
       "id": "marketing_branding",
       "label_fa": "بازاریابی و برندینگ",
-      "count_24h": 6,
+      "count_24h": 4,
       "series_7d": [
         9,
         5,
@@ -424,9 +424,9 @@
         9,
         8,
         10,
-        0
+        3
       ]
     }
   ],
-  "radar_fa": "موضوع‌های رو به رشد: پروتئین، سیستم فروش، نیروی انسانی؛ برندهای پرتکرار: کاله، دوغوش چای، پینار."
+  "radar_fa": "موضوع‌های رو به رشد: پروتئین، خرده‌فروشی غذا، منو؛ برندهای پرتکرار: بهنوش، پینار، وینگ‌استاپ."
 }
